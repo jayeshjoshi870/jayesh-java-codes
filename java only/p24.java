@@ -14,3 +14,6 @@ public class p24 {
 
     }
 }
+//&& both condition should be true .
+//|| atleast one condition should be true.
+// ! check if condition is false or not.
